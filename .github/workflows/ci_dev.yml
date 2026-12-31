@@ -9,4 +9,10 @@ jobs:
     steps:
       - name: clone repo
         uses: actions/checkout@v7
-        
+      - name : Install Dependencies
+         run: npm ci 
+      - name: Build, Lint HTML & CSS 
+        run : |
+        npx parcel build "src/index.html" --dirs-dir "dist" --public-url "/"
+        npx htmlhint "src/*.html"
+        npx stylelint "styles/*.css"
