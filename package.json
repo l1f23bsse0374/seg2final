@@ -1,0 +1,27 @@
+{
+  "name": "seg2final",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+  "@lezer/lr": "1.4.13"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l1f23bsse0374/seg2final.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/l1f23bsse0374/seg2final/issues"
+  },
+  "homepage": "https://github.com/l1f23bsse0374/seg2final#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^18.3.0"
+  }
+}
