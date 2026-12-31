@@ -1,0 +1,12 @@
+name: ci_dev_wf
+on:
+  pull_request:
+  branches:
+    - develop
+jobs:
+  build_lint_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone repo
+        uses: actions/checkout@v7
+        
